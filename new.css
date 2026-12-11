@@ -1,0 +1,103 @@
+/*--button--
+#btn{
+    background-color: black;
+    color:white;
+}
+
+#btn:hover{
+    background-color: pink;
+    color:rgb(5, 4, 4);
+    width: 200px;
+}
+
+--transition--
+#btn{
+    border: 2px solid brown;
+    width:100px;
+    height:100px;
+    transition:width 1s ease;
+}
+
+#btn:hover{
+    width:300px ;
+}
+
+--transform--
+#btn{
+    border: 2px solid brown;
+    width:100px;
+    height:100px;
+    margin:100px;
+    transition:transform 1s ease;
+}
+
+#btn:hover{
+    transform:scale(3) ;
+}
+
+--translate--
+#btn{
+    border: 2px solid brown;
+    width:100px;
+    height:100px;
+    margin:100px;
+    transition:transform 1s ease;
+}
+
+#btn:hover{
+    transform:translate(-200px,-200px) ;
+}
+
+--scale--
+#btn{
+    border: 2px solid brown;
+    width:100px;
+    height:100px;
+    margin:100px;
+    transition:transform 1s ease;
+}
+
+#btn:hover{
+    transform:scaleX(2);
+}
+
+--rotate--
+#btn{
+    border: 2px solid brown;
+    width:100px;
+    height:100px;
+    margin:100px;
+    transition:transform 3s ease ;
+}
+
+#btn:hover{
+    transform:rotate(90deg);
+}
+
+--skew--
+#btn{
+    border: 2px solid brown;
+    width:100px;
+    height:100px;
+    margin:100px;
+    transition:transform 3s ease ;
+}
+
+#btn:hover{
+    transform:skew(200deg);
+}
+
+--onlytransition--
+#btn{
+    border: 2px solid brown;
+    width:100px;
+    height:100px;
+    margin:100px;
+    transition:background-color 2s ease-out;
+}
+
+#btn:hover{
+    background-color:pink;
+}*/
+
+

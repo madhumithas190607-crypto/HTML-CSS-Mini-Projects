@@ -1,0 +1,67 @@
+body{
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+h1,h2{
+    color:rgba(165, 42, 42, 0.907);
+    font-family: Baskerville, 'Baskerville Old Face', 'Hoefler Text', Garamond, 'Times New Roman', serif;
+}
+a{
+    color: #b84424;
+}
+
+h1 {
+    text-align: center;
+    font-size: 2.2rem;
+    text-transform: uppercase;   
+    letter-spacing: 0.16em;      
+    font-weight: 800;         
+    margin-bottom: 45px;
+}
+h2 {
+    font-size: 1.35rem;
+    font-weight: bold;           
+    margin-top: 40px;
+    margin-bottom: 6px;
+}
+
+hr {
+    border: none;                      
+    border-top: 3px dashed #b84424;    
+    height: 2px;                        
+    margin-top: 2px;
+    margin-bottom: 25px;
+    width: 100%;
+}
+
+ul {
+    list-style-type: none; 
+    padding-left: 20px;
+}
+
+ul li::before {
+    content: "☕";          
+    display: inline-block;
+    width: 1.5em;          
+    margin-left: -1.5em;
+    font-size: 0.9rem;     
+}
+
+ol li::marker {
+    color: #fb750f;       
+    font-weight: bold;    
+    font-size: 1.1rem;    
+}
+b{
+   font-family: "Inter", "Helvetica Neue", Arial, sans-serif;
+  font-style: italic;
+  font-weight: 400; 
+  color: #9c9288;
+}
+body {
+  background-color: #FFF8F0;
+}
+
+
+
+
